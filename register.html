@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Register - Klepon Belight</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f7f2;
+            margin: 0;
+        }
+
+        /* HEADER */
+        .header {
+            background: linear-gradient(to right, #2e8b57, #3cb371);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        /* MENU */
+        .menu {
+            background: #228b22;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .menu a:hover {
+            color: yellow;
+        }
+
+        /* FORM */
+        .container {
+            width: 500px;
+            margin: 40px auto;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #2e8b57;
+            margin-bottom: 30px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        .btn {
+            width: 100%;
+            background: #2e8b57;
+            color: white;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1f6b43;
+        }
+
+        /* FOOTER */
+        .footer {
+            background: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 40px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+
+        <table width="100%">
+            <tr>
+
+                <td width="120" align="center">
+                    <img src="logo.png" width="100">
+                </td>
+
+                <td align="center">
+                    <h1>KLEPON BELIGHT</h1>
+                    <p>Halaman Registrasi Pelanggan</p>
+                </td>
+
+                <!-- KOSONGKAN KANAN BIAR TENGAH -->
+                <td width="120"></td>
+
+            </tr>
+        </table>
+
+    </div>
+
+    <!-- MENU -->
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="produk.html">Produk</a>
+        <a href="register.html">Register</a>
+        <a href="profil.html">Profil</a>
+    </div>
+
+    <!-- FORM REGISTER -->
+    <div class="container">
+
+        <h2>Form Registrasi</h2>
+
+        <form>
+
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukkan nama lengkap">
+
+            <label>Email</label>
+            <input type="email" placeholder="Masukkan email">
+
+            <label>No HP</label>
+            <input type="text" placeholder="Masukkan nomor HP">
+
+            <label>Jenis Kelamin</label>
+            <select>
+                <option>Laki-laki</option>
+                <option>Perempuan</option>
+            </select>
+
+            <label>Alamat</label>
+            <textarea rows="4" placeholder="Masukkan alamat"></textarea>
+
+            <button type="submit" class="btn">
+                Daftar Sekarang
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2026 Klepon Belight
+    </div>
+
+</body>
+
+</html>
